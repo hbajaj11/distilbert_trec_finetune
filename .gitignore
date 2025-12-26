@@ -1,0 +1,6 @@
+data/
+trec_finetune/
+.venv/
+__pycache__/
+evaluate_saved.py 
+requirements_old.txt
